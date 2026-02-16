@@ -38,7 +38,7 @@ importers:
         version: 7.0.2(@types/node@25.0.3)
       homebridge:
         specifier: ^2.0.0-beta.66
-        version: 2.0.0-beta.68
+        version: 2.0.0-beta.71
       neostandard:
         specifier: ^0.12.0
         version: 0.12.2(@typescript-eslint/utils@8.50.1(eslint@9.39.2)(typescript@5.9.3))(eslint@9.39.2)(typescript@5.9.3)
@@ -114,17 +114,17 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@homebridge/ciao@1.3.4':
-    resolution: {integrity: sha512-qK6ZgGx0wwOubq/MY6eTbhApQHBUQCvCOsTYpQE01uLvfA2/Prm6egySHlZouKaina1RPuDwfLhCmsRCxwHj3Q==}
+  '@homebridge/ciao@1.3.5':
+    resolution: {integrity: sha512-f7MAw7YuoEYgJEQ1VyRcLHGuVmCpmXi65GVR8CAtPWPqIZf/HFr4vHzVpOfQMpEQw9Pt5uh07guuLt5HE8ruog==}
     hasBin: true
 
-  '@homebridge/dbus-native@0.7.2':
-    resolution: {integrity: sha512-BNVe6YNxiy5x/E5/ZXDIWMD6Njv9cjW59PM/1CMpYe0jLAJ8pJN+Tq/JhVs3gXwmTavz2S86/sspmHquChet8A==}
+  '@homebridge/dbus-native@0.7.3':
+    resolution: {integrity: sha512-21RywQjjJPssTNdz9gZtKquShzlIz8hDQ1SGAYmOWdoRwSsi+znCt10LAjDSXB8AVVMwothTm0KQx2KJSBhLAg==}
     hasBin: true
 
-  '@homebridge/hap-nodejs@2.0.3-beta.0':
-    resolution: {integrity: sha512-Fpta5FD+OejWfWY64c4jVHzPshfc6SlFlhB1GqW3wY4ZorB8ZbbfRu8M4aR3/JDuRcg7xhiIeGGLNSsnkFxJdg==}
-    engines: {node: ^20 || ^22 || ^24}
+  '@homebridge/hap-nodejs@2.1.0':
+    resolution: {integrity: sha512-ETXfjNXCaLy09d7tiANXi/X+f9JywjtaOWtN7ZF6OEdPT1InYgAI0CrWdakxdQYPSM4PSEfm+p2g4UryQMAtOQ==}
+    engines: {node: ^22 || ^24}
 
   '@homebridge/plugin-ui-utils@2.1.2':
     resolution: {integrity: sha512-WnG7cUKoxJlnBaRRMSE1k3tYq9NpzbPVEcXza+ODxkeD6W/DWCoCXillWwIPj+/ZFywlrkueZcxJvXH4NB023A==}
@@ -186,27 +186,27 @@ packages:
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
 
-  '@matter/general@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-zoPT4LAutfbskFCKiKmQYumqLVTNBWf2NCP+hFWLPkh+yOhxe49GcMYe+JGc8BJTKLjlHn/Nlamv36Ok7jxzjQ==}
+  '@matter/general@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-DX+toR42HlLGzC1BNgUwO0YTTAW7yJlW9gu67M8DkN0MJtVY/5AoZYSb0CH4xVJ1EsoL3Zj16DH19Xuw57kAoQ==}
 
-  '@matter/main@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-Db450KfkFwVoJ3is30ZuRlMdjyMK9AL012h4WSS7ABFMJGR+AT7dVHWPVpeN9ndiY8/DOwrfpACqZjIUCvgJcA==}
+  '@matter/main@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-DFauPLll8nMBt7N57vi8IW//013JJW2AXEiBpM5rTB77PTLGYEeQHFIGzXpkotMVJX2K2cq88Uo2aH+fYU6csg==}
 
-  '@matter/model@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-w5DcVF6AIxNaexLhQsay3vH+tYfjUSD3K1pbR6Zpdijjq/al/smkR6scBnte6iUWLcTg6eb9wF4kN02e3ZJP7A==}
+  '@matter/model@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-83fITFxv7F1ZEs6drZMnqaeh6aBcESH9RVqrwajj8+nsK0/Rlld7Wf1Jd4sgQzQ/SyAyny8FEveXLZ4oSBbu2A==}
 
-  '@matter/node@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-IleJKZlFzetaHQzDBdte1yja2oS/bT8ESqDo2dcBRvJSaYYkLjTN+awAstsSDpyKKPSsv84iJtcok1oVC1jJ0w==}
+  '@matter/node@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-eU4RosSRBrtI4ndmTT4DmVs6tJUh060Gx5cxCdo0vsWRyUlTtuYqHLsuIsnBge999FH48ACYVfmDXVgGQODo1A==}
 
-  '@matter/nodejs@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-n0b6iJea3nsLYAJBhC/6GIjU8KopShVAug0ppa6YkHnOJOxVCyIH6jWTIjS83rPKde+7rBPcPqgn3DrxWSwJlw==}
+  '@matter/nodejs@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-ENidRnPOxyzYCGT2wBnlswDT1SVBrBc4jgFEH9AG6QfaDAfaKDMJgsl8851AjKsBPsf1H6F5OnZ9vAaS5wvC3g==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.13.0'}
 
-  '@matter/protocol@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-au//onyIrCJbHXQwB414BQErDypW6dZ5U2iNufwgGtmxZ1DTTGMB4MA8DKC0betaW+VpZJ9jy+wf1kqqdCOQCQ==}
+  '@matter/protocol@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-FKZOCKp/nKUXchoJ5t4QoPXPkz7aGjt2l3gRqewVjyfrfdfq5SgbJuxESldVbLWxZLD9OFJVXUvOgC+JOsb58g==}
 
-  '@matter/types@0.16.0-alpha.0-20251228-8b11eb535':
-    resolution: {integrity: sha512-ihsQEYvshH/2t5OgMrCiUfUZBGvaFPP27maF/LSCkOpcwHEOl1dICHvaO5nsFEr27cBuvTyrx7+ycl4mZsWANg==}
+  '@matter/types@0.16.9-alpha.0-20260211-5dcebea26':
+    resolution: {integrity: sha512-m6efLBn/wEwoX81f/hHCvXJn7VA8F9DKaEbe5084imbeqUFHwYdKKMwBxp15YEit6rZEneXGRt75QbicSmp60A==}
 
   '@napi-rs/wasm-runtime@0.2.12':
     resolution: {integrity: sha512-ZVWUcfwY4E/yPitQJl481FjFo3K22D6qF0DuFH6Y/nbnE11GY5uguDxZMGXPQ8WQ0128MXQD7TnfHyK4oWoIJQ==}
@@ -545,9 +545,6 @@ packages:
     resolution: {integrity: sha512-LHE+8BuR7RYGDKvnrmcuSq3tDcKv9OFEXQt/HpbZhY7V6h0zlUXutnAD82GiFx9rdieCMjkvtcsPqBwgUl1Iiw==}
     engines: {node: '>= 0.4'}
 
-  array-flatten@3.0.0:
-    resolution: {integrity: sha512-zPMVc3ZYlGLNk4mpK1NzP2wg0ml9t7fUgDsayR5Y5rSzxQilzR9FGu/EH2jQOcKSAeAfWeylyW8juy3OkWRvNA==}
-
   array-includes@3.1.9:
     resolution: {integrity: sha512-FmeCCAenzH0KH381SPT5FZmiA/TmpndpcaShhfgEN9eCVjnFBqq3l1xrI42y8+PPLI6hypzou4GXw00WHmPBLQ==}
     engines: {node: '>= 0.4'}
@@ -603,8 +600,8 @@ packages:
   bl@6.1.6:
     resolution: {integrity: sha512-jLsPgN/YSvPUg9UX0Kd73CXpm2Psg9FxMeCSXnk3WBO3CMT10JMwijubhGfHCnFu6TPn1ei3b975dxv7K2pWVg==}
 
-  bonjour-hap@3.9.1:
-    resolution: {integrity: sha512-ubpbZSBwRyAx2+j5RLKFO+QuRvB02s+7rinC0rQzICx9hEc0zryjRz56Rr9lxoW7UkE/mnZ4rP4mnTCF4/iUkg==}
+  bonjour-hap@3.10.0:
+    resolution: {integrity: sha512-2/jKd5X4WgvRQXIjwMtc26nT1cuD0DbAwmVJ9vq/IVvWUNxL7Tce3valQUXnkQ0yL38/jSmrXAUL2nPGZB9hGg==}
 
   boxen@5.1.2:
     resolution: {integrity: sha512-9gYgQKXx+1nP8mP7CzFyaUARhg7D3n1dF/FnErWmu9l6JvGpNUN278h0aSb+QjoiKSWG+iZ3uHrcqk0qrY9RQQ==}
@@ -741,8 +738,8 @@ packages:
     resolution: {integrity: sha512-qiBjkpbMLO/HL68y+lh4q0/O1MZFj2RX6X/KmMa3+gJD3z+WwI1ZzDHysvqHGS3mP6mznPckpXmw1nI9cJjyRg==}
     hasBin: true
 
-  commander@14.0.2:
-    resolution: {integrity: sha512-TywoWNNRbhoD0BXs1P3ZEScW8W5iKrnbithIl0YH+uCmBd0QpPOA8yc82DS3BIE5Ma6FnBVUsJ7wVUDz4dvOWQ==}
+  commander@14.0.3:
+    resolution: {integrity: sha512-H+y0Jo/T1RZ9qPP4Eh1pkcQcLRglraJaSLoyOtHxu6AapkjWVCy2Sit1QQ4x3Dng8qDlSsZEet7g5Pq06MvTgw==}
     engines: {node: '>=20'}
 
   commander@7.2.0:
@@ -812,10 +809,6 @@ packages:
   decompress-response@6.0.0:
     resolution: {integrity: sha512-aW35yZM6Bb/4oJlZncMH2LCoZtJXTRxES17vE3hoRiowU2kWHaJKFkSBDnDR+cm9J+9QhXmREyIfv0pji9ejCQ==}
     engines: {node: '>=10'}
-
-  deep-equal@2.2.3:
-    resolution: {integrity: sha512-ZIwpnevOurS8bpT4192sqAowWM76JDKSHYzMLty3BZGSswgq6pBaH3DhCSW5xVAZICZyKdOBPjwww5wfgT/6PA==}
-    engines: {node: '>= 0.4'}
 
   deep-extend@0.6.0:
     resolution: {integrity: sha512-LOHxIOaPYdHlJRtCQfDIVZtfw/ufM8+rVj649RIHzcm/vGwQRXFt6OPqIFWsm2XEMrNIEtWR64sY1LEKD2vAOA==}
@@ -900,9 +893,6 @@ packages:
   es-errors@1.3.0:
     resolution: {integrity: sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==}
     engines: {node: '>= 0.4'}
-
-  es-get-iterator@1.1.3:
-    resolution: {integrity: sha512-sPZmqHBe6JIiTfN5q2pEi//TwxmAFHwj/XEuYjTuse78i8KxaqMTTzxPoFKuzRpDpTJ+0NAbpfenkmH2rePtuw==}
 
   es-iterator-helpers@1.2.2:
     resolution: {integrity: sha512-BrUQ0cPTB/IwXj23HtwHjS9n7O4h9FX94b4xc5zlTHxeLgTAdzYUDyy6KdExAl9lbN5rtfe44xpjpmj9grxs5w==}
@@ -1195,11 +1185,12 @@ packages:
 
   glob@10.5.0:
     resolution: {integrity: sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-dirs@3.0.1:
     resolution: {integrity: sha512-NBcGGFbBA9s1VzD41QXDG+3++t9Mn5t1FpLdhESY6oKY4gYTFpX4wO3sqGUa0Srjtbfj3szX0RnemmrVRUdULA==}
@@ -1282,9 +1273,9 @@ packages:
     engines: {node: '>=10.4'}
     hasBin: true
 
-  homebridge@2.0.0-beta.68:
-    resolution: {integrity: sha512-nsCSZaJ+hqcpUQ94Rnx3nhiTxUZf8IuPBCx1UYwedMq2qssD1G7QtBbu4TUUAtSKN+tyMvKzlf4zA+SNz0rKqA==}
-    engines: {node: ^20.7.0 || ^22 || ^24}
+  homebridge@2.0.0-beta.71:
+    resolution: {integrity: sha512-OodixJEtJt0dlq0Nye1dQTEdwXv70qIvuaw4lgNinh/yuG+OpmMhBWBYEIhEqRA1bUGETUMBuY+IFlLeMNQaIg==}
+    engines: {node: ^22 || ^24}
     hasBin: true
 
   html-escaper@2.0.2:
@@ -1357,10 +1348,6 @@ packages:
   ip-address@10.1.0:
     resolution: {integrity: sha512-XXADHxXmvT9+CRxhXg56LJovE+bmWnEWB78LB83VZTprKTmaC5QfruXocxzTZ2Kl0DNwKuBdlIhjL8LeY8Sf8Q==}
     engines: {node: '>= 12'}
-
-  is-arguments@1.2.0:
-    resolution: {integrity: sha512-7bVbi0huj/wrIAOzb8U1aszg9kdi3KN/CyU19CTI7tAoZYEZoL9yCDXpbXN+uPsuWnP02cyug1gleqq+TU+YCA==}
-    engines: {node: '>= 0.4'}
 
   is-array-buffer@3.0.5:
     resolution: {integrity: sha512-DDfANUiiG2wC1qawP66qlTugJeL5HyzMpfr8lLK+jMQirGzNod0B12cFB/9q838Ru27sBwfw78/rdoU7RERz6A==}
@@ -1778,10 +1765,6 @@ packages:
     resolution: {integrity: sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew==}
     engines: {node: '>= 0.4'}
 
-  object-is@1.1.6:
-    resolution: {integrity: sha512-F8cZ+KfGlSGi09lJT7/Nd6KJZ9ygtvYC0/UYYLI9nmQKLMnydpB9yvbv9K1uSkEu7FU9vYPmVwLg328tX+ot3Q==}
-    engines: {node: '>= 0.4'}
-
   object-keys@1.1.1:
     resolution: {integrity: sha512-NuAESUOUMrlIXOfHKzD6bpPu3tYt3xvjNdRIQ+FeT0lNb4K8WR70CaDxhuNguS2XG+GjkyMwOzsN5ZktImfhLA==}
     engines: {node: '>= 0.4'}
@@ -2065,8 +2048,9 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sax@1.4.3:
-    resolution: {integrity: sha512-yqYn1JhPczigF94DMS+shiDMjDowYO6y9+wB/4WgO0Y19jWYk0lQ4tuG5KI7kj4FTp1wxPj5IFfcrz/s1c3jjQ==}
+  sax@1.4.4:
+    resolution: {integrity: sha512-1n3r/tGXO6b6VXMdFT54SHzT9ytu9yr7TaELowdYpMqY/Ao7EnlQGmAQ1+RatX7Tkkdm6hONI2owqNx2aZj5Sw==}
+    engines: {node: '>=11.0.0'}
 
   semver-diff@3.1.1:
     resolution: {integrity: sha512-GX0Ix/CJcHyB8c4ykpHGIAvLyOwOobtM/8d+TQkAd81/bEjgPHrfba41Vpesr7jX/t8Uh+R3EX9eAS5be+jQYg==}
@@ -2078,6 +2062,11 @@ packages:
 
   semver@7.7.3:
     resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.7.4:
+    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2604,7 +2593,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@homebridge/ciao@1.3.4':
+  '@homebridge/ciao@1.3.5':
     dependencies:
       debug: 4.4.3
       fast-deep-equal: 3.1.3
@@ -2613,7 +2602,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@homebridge/dbus-native@0.7.2':
+  '@homebridge/dbus-native@0.7.3':
     dependencies:
       event-stream: 4.0.1
       hexy: 0.3.5
@@ -2622,11 +2611,11 @@ snapshots:
       safe-buffer: 5.2.1
       xml2js: 0.6.2
 
-  '@homebridge/hap-nodejs@2.0.3-beta.0':
+  '@homebridge/hap-nodejs@2.1.0':
     dependencies:
-      '@homebridge/ciao': 1.3.4
-      '@homebridge/dbus-native': 0.7.2
-      bonjour-hap: 3.9.1
+      '@homebridge/ciao': 1.3.5
+      '@homebridge/dbus-native': 0.7.3
+      bonjour-hap: 3.10.0
       debug: 4.4.3
       fast-srp-hap: 2.0.4
       futoin-hkdf: 1.5.3
@@ -2687,49 +2676,49 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
-  '@matter/general@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/general@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
       '@noble/curves': 2.0.1
 
-  '@matter/main@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/main@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/model': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/node': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/protocol': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/types': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/model': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/node': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/protocol': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/types': 0.16.9-alpha.0-20260211-5dcebea26
     optionalDependencies:
-      '@matter/nodejs': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/nodejs': 0.16.9-alpha.0-20260211-5dcebea26
 
-  '@matter/model@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/model@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
 
-  '@matter/node@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/node@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/model': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/protocol': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/types': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/model': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/protocol': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/types': 0.16.9-alpha.0-20260211-5dcebea26
 
-  '@matter/nodejs@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/nodejs@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/node': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/protocol': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/types': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/node': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/protocol': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/types': 0.16.9-alpha.0-20260211-5dcebea26
     optional: true
 
-  '@matter/protocol@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/protocol@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/model': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/types': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/model': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/types': 0.16.9-alpha.0-20260211-5dcebea26
 
-  '@matter/types@0.16.0-alpha.0-20251228-8b11eb535':
+  '@matter/types@0.16.9-alpha.0-20260211-5dcebea26':
     dependencies:
-      '@matter/general': 0.16.0-alpha.0-20251228-8b11eb535
-      '@matter/model': 0.16.0-alpha.0-20251228-8b11eb535
+      '@matter/general': 0.16.9-alpha.0-20260211-5dcebea26
+      '@matter/model': 0.16.9-alpha.0-20260211-5dcebea26
 
   '@napi-rs/wasm-runtime@0.2.12':
     dependencies:
@@ -2947,7 +2936,7 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.50.1
       debug: 4.4.3
       minimatch: 9.0.5
-      semver: 7.7.3
+      semver: 7.7.4
       tinyglobby: 0.2.15
       ts-api-utils: 2.3.0(typescript@5.9.3)
       typescript: 5.9.3
@@ -3089,8 +3078,6 @@ snapshots:
       call-bound: 1.0.4
       is-array-buffer: 3.0.5
 
-  array-flatten@3.0.0: {}
-
   array-includes@3.1.9:
     dependencies:
       call-bind: 1.0.8
@@ -3181,10 +3168,9 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 4.7.0
 
-  bonjour-hap@3.9.1:
+  bonjour-hap@3.10.0:
     dependencies:
-      array-flatten: 3.0.0
-      deep-equal: 2.2.3
+      fast-deep-equal: 3.1.3
       multicast-dns: 7.2.5
       multicast-dns-service-types: 1.1.0
 
@@ -3341,7 +3327,7 @@ snapshots:
 
   color-support@1.1.3: {}
 
-  commander@14.0.2: {}
+  commander@14.0.3: {}
 
   commander@7.2.0: {}
 
@@ -3410,27 +3396,6 @@ snapshots:
   decompress-response@6.0.0:
     dependencies:
       mimic-response: 3.1.0
-
-  deep-equal@2.2.3:
-    dependencies:
-      array-buffer-byte-length: 1.0.2
-      call-bind: 1.0.8
-      es-get-iterator: 1.1.3
-      get-intrinsic: 1.3.0
-      is-arguments: 1.2.0
-      is-array-buffer: 3.0.5
-      is-date-object: 1.1.0
-      is-regex: 1.2.1
-      is-shared-array-buffer: 1.0.4
-      isarray: 2.0.5
-      object-is: 1.1.6
-      object-keys: 1.1.1
-      object.assign: 4.1.7
-      regexp.prototype.flags: 1.5.4
-      side-channel: 1.1.0
-      which-boxed-primitive: 1.1.1
-      which-collection: 1.0.2
-      which-typed-array: 1.1.19
 
   deep-extend@0.6.0: {}
 
@@ -3567,18 +3532,6 @@ snapshots:
 
   es-errors@1.3.0: {}
 
-  es-get-iterator@1.1.3:
-    dependencies:
-      call-bind: 1.0.8
-      get-intrinsic: 1.3.0
-      has-symbols: 1.1.0
-      is-arguments: 1.2.0
-      is-map: 2.0.3
-      is-set: 2.0.3
-      is-string: 1.1.1
-      isarray: 2.0.5
-      stop-iteration-iterator: 1.1.0
-
   es-iterator-helpers@1.2.2:
     dependencies:
       call-bind: 1.0.8
@@ -3630,7 +3583,7 @@ snapshots:
   eslint-compat-utils@0.5.1(eslint@9.39.2):
     dependencies:
       eslint: 9.39.2
-      semver: 7.7.3
+      semver: 7.7.4
 
   eslint-import-context@0.1.9(unrs-resolver@1.11.1):
     dependencies:
@@ -3670,7 +3623,7 @@ snapshots:
       eslint-import-context: 0.1.9(unrs-resolver@1.11.1)
       is-glob: 4.0.3
       minimatch: 10.1.1
-      semver: 7.7.3
+      semver: 7.7.4
       stable-hash-x: 0.2.0
       unrs-resolver: 1.11.1
     optionalDependencies:
@@ -3688,7 +3641,7 @@ snapshots:
       globals: 15.15.0
       globrex: 0.1.2
       ignore: 5.3.2
-      semver: 7.7.3
+      semver: 7.7.4
       ts-declaration-location: 1.0.7(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
@@ -4063,15 +4016,15 @@ snapshots:
 
   hexy@0.3.5: {}
 
-  homebridge@2.0.0-beta.68:
+  homebridge@2.0.0-beta.71:
     dependencies:
-      '@homebridge/hap-nodejs': 2.0.3-beta.0
-      '@matter/main': 0.16.0-alpha.0-20251228-8b11eb535
+      '@homebridge/hap-nodejs': 2.1.0
+      '@matter/main': 0.16.9-alpha.0-20260211-5dcebea26
       chalk: 5.6.2
-      commander: 14.0.2
+      commander: 14.0.3
       fs-extra: 11.3.3
       qrcode-terminal: 0.12.0
-      semver: 7.7.3
+      semver: 7.7.4
       source-map-support: 0.5.21
     transitivePeerDependencies:
       - supports-color
@@ -4148,11 +4101,6 @@ snapshots:
 
   ip-address@10.1.0: {}
 
-  is-arguments@1.2.0:
-    dependencies:
-      call-bound: 1.0.4
-      has-tostringtag: 1.0.2
-
   is-array-buffer@3.0.5:
     dependencies:
       call-bind: 1.0.8
@@ -4180,7 +4128,7 @@ snapshots:
 
   is-bun-module@2.0.0:
     dependencies:
-      semver: 7.7.3
+      semver: 7.7.4
 
   is-callable@1.2.7: {}
 
@@ -4430,7 +4378,7 @@ snapshots:
 
   make-dir@4.0.0:
     dependencies:
-      semver: 7.7.3
+      semver: 7.7.4
 
   map-stream@0.0.7: {}
 
@@ -4569,11 +4517,6 @@ snapshots:
   object-assign@4.1.1: {}
 
   object-inspect@1.13.4: {}
-
-  object-is@1.1.6:
-    dependencies:
-      call-bind: 1.0.8
-      define-properties: 1.2.1
 
   object-keys@1.1.1: {}
 
@@ -4894,7 +4837,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sax@1.4.3: {}
+  sax@1.4.4: {}
 
   semver-diff@3.1.1:
     dependencies:
@@ -4903,6 +4846,8 @@ snapshots:
   semver@6.3.1: {}
 
   semver@7.7.3: {}
+
+  semver@7.7.4: {}
 
   set-function-length@1.2.2:
     dependencies:
@@ -5270,7 +5215,7 @@ snapshots:
       is-yarn-global: 0.3.0
       latest-version: 5.1.0
       pupa: 2.1.1
-      semver: 7.7.3
+      semver: 7.7.4
       semver-diff: 3.1.1
       xdg-basedir: 4.0.0
 
@@ -5433,7 +5378,7 @@ snapshots:
 
   xml2js@0.6.2:
     dependencies:
-      sax: 1.4.3
+      sax: 1.4.4
       xmlbuilder: 11.0.1
 
   xmlbuilder@11.0.1: {}
