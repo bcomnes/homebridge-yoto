@@ -21,7 +21,7 @@
     "homebridge": "^2.0.0-beta.66",
     "neostandard": "^0.12.0",
     "npm-run-all2": "^8.0.1",
-    "typescript": "~5.9.3"
+    "typescript": "~6.0.2"
   },
   "engines": {
     "node": ">=22",
